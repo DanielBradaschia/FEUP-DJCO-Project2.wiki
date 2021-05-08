@@ -12,6 +12,7 @@
   - [Earth](#)
   - [Fire](#)
 - [Game Engine](https://unity.com/)
+- [Sound Design](#)
 - [Concept Art](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Concept-Art)
 - [Project Plan](#)
 - [Test Plan](#)
