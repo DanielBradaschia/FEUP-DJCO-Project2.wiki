@@ -1,14 +1,15 @@
 # Magic Eternal
 
 ## Team Members:
-1. Developers:
+
+- Developers:
   - João Monteiro
   - Daniel Bradaschia
   - Miguel Castro
   - Inês Marques
-2. 3D Modeller
+- 3D Modeller
   - Nuno Vieira
-3. Sound Designers
+- Sound Designers
   - Daniel Diogo
   - Daniela Faria
 
@@ -18,8 +19,9 @@ _**Magic Eternal**_ is a 3D single player game. The game is based on a series of
 
 
 ## Documentation
+
 Game Design Document
 
 Concept Document 
- 
+
 Brainstorming 
