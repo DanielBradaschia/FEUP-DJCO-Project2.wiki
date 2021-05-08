@@ -14,5 +14,5 @@
 - [Game Engine](https://unity.com/)
 - [Sound Design](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Sound-Design)
 - [Concept Art](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Concept-Art)
-- [Project Plan](#)
-- [Test Plan](#)
+- [Project Plan](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Project-Plan)
+- [Test Plan](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Test-Plan)
