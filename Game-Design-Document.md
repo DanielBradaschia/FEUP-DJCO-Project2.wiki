@@ -2,11 +2,11 @@
 
 ## List of Content
 
-- [Story](#)
-- [Game Interface](#)
+- [Story](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Story)
+- [Game Interface](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-Interface)
 - [Character Abilities](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Character-Abilities)
-- [Game World Description and Design](#)
-- [Game Level Design](#) 
+- [Game World Description and Design](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-World)
+- [Game Level Design](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-Level-Design) 
   - [Air](#)
   - [Water](#)
   - [Earth](#)
