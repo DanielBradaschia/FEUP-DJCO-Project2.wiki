@@ -2,16 +2,16 @@
 
 ## List of Content
 
-- Story
-- Game Interface
-- Character Abilities
-- Game World description and design
-- Game Level Design 
-  - Air
-  - Water
-  - Earth
-  - Fire
+- [Story](#)
+- [Game Interface](#)
+- [Character Abilities](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Character-Abilities)
+- [Game World Description and Design](#)
+- [Game Level Design](#) 
+  - [Air](#)
+  - [Water](#)
+  - [Earth](#)
+  - [Fire](#)
 - [Game Engine](https://unity.com/)
-- Concept Art
-- Project Plan
-- Test Plan
+- [Concept Art](#)
+- [Project Plan](#)
+- [Test Plan](#)
