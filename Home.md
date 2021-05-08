@@ -7,9 +7,9 @@
   - Daniel Bradaschia
   - Miguel Castro
   - Inês Marques
-- 3D Modeller
+- 3D Modeller:
   - Nuno Vieira
-- Sound Designers
+- Sound Designers:
   - Daniel Diogo
   - Daniela Faria
 
