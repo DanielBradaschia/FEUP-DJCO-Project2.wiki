@@ -4,12 +4,14 @@
 
 - Story
 - Game Interface
-- Character Abilities and Items
+- Character Abilities
 - Game World description and design
 - Game Level Design 
- - Air
-
-- Game Engine
+  - Air
+  - Water
+  - Earth
+  - Fire
+- [Game Engine](https://unity.com/)
 - Concept Art
 - Project Plan
 - Test Plan
