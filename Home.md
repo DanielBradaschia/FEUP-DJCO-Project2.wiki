@@ -22,4 +22,4 @@ _**Magic Eternal**_ is a 3D single player game. The game is based on a series of
 
 Game Design Document
 
-[Concept Document] (https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Concept-Document)
+[Concept Document](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Concept-Document)
