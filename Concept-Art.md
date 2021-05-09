@@ -6,15 +6,13 @@
 ## Character Designs
 ### Main Character
 ![](https://i.ibb.co/YZGyqZD/Capturar-4.png)
+![](https://i.ibb.co/nkfXRpK/IMG20210403155356.jpg)
 
 ### Air Boss
 ![](https://i.ibb.co/BHJ5xNs/Mage-Concept-Art.png)
 
 ### Fire Boss
 ![](https://i.ibb.co/k3tbQkD/Fire-Boss-concept-art.png)
-
-### Water Boss
-![](https://i.ibb.co/nkfXRpK/IMG20210403155356.jpg)
 
 ## Level Design
 ### Air Level
