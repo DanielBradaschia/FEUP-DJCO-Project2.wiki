@@ -1,4 +1,4 @@
-# Magic Eternal
+# Team A - Magic Eternal
 
 ## Team Members:
 
