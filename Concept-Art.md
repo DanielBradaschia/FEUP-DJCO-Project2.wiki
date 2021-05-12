@@ -14,6 +14,9 @@
 ### Fire Boss
 ![](https://i.ibb.co/k3tbQkD/Fire-Boss-concept-art.png)
 
+### Water Boss
+![Water Boss](https://user-images.githubusercontent.com/81817652/118053736-f6a11300-b37c-11eb-8b80-01dac8c24e40.png)
+
 ## Level Design
 ### Air Level
 ![](https://i.ibb.co/m0DMrsZ/Air-Level-sketch-side-view.png)
