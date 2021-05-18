@@ -17,6 +17,9 @@
 ### Water Boss
 ![Water Boss](https://user-images.githubusercontent.com/81817652/118053736-f6a11300-b37c-11eb-8b80-01dac8c24e40.png)
 
+### Air Enemy
+![Air Enemy concept art](https://user-images.githubusercontent.com/81817652/118676777-98988380-b7f3-11eb-834d-ca51e7f19f59.png)
+
 ## Level Design
 ### Air Level
 ![](https://i.ibb.co/m0DMrsZ/Air-Level-sketch-side-view.png)
