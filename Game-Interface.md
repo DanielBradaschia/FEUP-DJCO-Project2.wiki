@@ -5,7 +5,7 @@ Magic Eternal features an intuitive and attractive Graphical Interface, allowing
 
 ## Main Menu
 The Main Menu allows the user to easily start/quit the game as well as accessing the options menu.
-![](https://i.ibb.co/C0GzFTF/Screenshot-2021-05-23-172949.png)
+![](https://i.ibb.co/c8Pb1H8/gsrrgtzsehyg.png)
 
 ## Options Menu
 The Options Menu gives the user an easy way to control the volume and change his/hers resolution as required.
