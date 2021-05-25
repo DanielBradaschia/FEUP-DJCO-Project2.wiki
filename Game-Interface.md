@@ -13,4 +13,5 @@ The Options Menu gives the user an easy way to control the volume and change his
 
 ## In-Game Interface
 The UI during gameplay is simple to understand, having a bar representing the player's health and four icons indicating the magic spells and their respective availability. 
+
 ![](https://i.ibb.co/5MM1Fg7/Screenshot-2021-05-23-172923.png)
