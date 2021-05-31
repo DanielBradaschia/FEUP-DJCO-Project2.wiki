@@ -20,6 +20,9 @@
 ### Air Enemy
 ![Air Enemy concept art](https://user-images.githubusercontent.com/81817652/118676777-98988380-b7f3-11eb-834d-ca51e7f19f59.png)
 
+### Ground Enemy
+![Earth Enemy Concept Art](https://user-images.githubusercontent.com/81817652/120207531-79064f80-c224-11eb-887f-a18eb128eb29.png)
+
 ## Level Design
 ### Air Level
 ![](https://i.ibb.co/m0DMrsZ/Air-Level-sketch-side-view.png)
