@@ -9,10 +9,10 @@ All the soundtracks were composed specifically for Magic Eternal:
 * The over world theme is somewhat of an energetic and happy tune so that it doesn't get too serious;
 * The boss theme's purpose was to create that tension and intensity of an important battle.
 
-##Ambient
+## Ambient
 The ambient sounds chosen to the air level were just some recordings of wind taken from freesound.org.
 
-##Effects
+## Effects
 
 Most of the sound effects were taken from freesound.org and were edited before being ready to use. Among the techniques and tools used to edit the sounds were the cutting of the sound samples, volume automation, use of Equalization Filters, Reverb, Delay, Chorus and Pitch-Shifting.
 
