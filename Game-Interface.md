@@ -9,9 +9,9 @@ The Main Menu allows the user to easily start/quit the game as well as accessing
 
 ## Options Menu
 The Options Menu gives the user an easy way to control the volume and change his/hers resolution as required.
-![](https://i.ibb.co/44vLVpF/Screenshot-2021-05-23-172532.png)
+![](https://i.ibb.co/wJzVY9M/Screenshot-2021-06-23-144030.jpg)
 
 ## In-Game Interface
-The UI during gameplay is simple to understand, having a bar representing the player's health and four icons indicating the magic spells and their respective availability. 
+The UI during gameplay is simple to understand, having a bar representing the player's health and four icons indicating the magic spells and their respective availability. When available, the player will also have the option of using the spellbook, in which he/she can choose their magic spells.
 
-![](https://i.ibb.co/5MM1Fg7/Screenshot-2021-05-23-172923.png)
+![](https://i.ibb.co/x25kWM2/Screenshot-2021-06-23-144250.jpg)
