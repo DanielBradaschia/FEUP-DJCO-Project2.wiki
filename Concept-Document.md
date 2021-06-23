@@ -29,6 +29,7 @@ The target platform is Windows 10 PC
 The following games can be compared to ours in the sense that their objective is to defeat a certain number of bosses.
  - Wizard of Legend
  - Moonlighter
+
 Having been made by a professional game studio with more experience these games include other features that ours does not.
  
 ## Goals
