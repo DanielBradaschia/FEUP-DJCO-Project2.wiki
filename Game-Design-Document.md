@@ -15,4 +15,3 @@
 - [Sound Design](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Sound-Design)
 - [Concept Art](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Concept-Art)
 - [Project Plan](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Project-Plan)
-- [Test Plan](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Test-Plan)
