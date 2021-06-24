@@ -5,7 +5,7 @@
 - [Story](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Story)
 - [Game Interface](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-Interface)
 - [Character Abilities](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Character-Abilities)
-- [Game World Description and Design](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-World)
+- [Game World Description](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-World)
 - [Game Overview](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-Overview)
   - [Game Level Design](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Game-Level-Design) 
     - [Air](https://github.com/DanielBradaschia/FEUP-DJCO-Project2/wiki/Air-Level)
